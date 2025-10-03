@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fylo Landing Page</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png" />
+  <style>
+    body {
+      margin: 0;
+      font-family: sans-serif;
+      background-color: white;
+      color: white;
+      display: flex;
+      justify-content: center;
+    }
+
+    .container {
+      width: 900px;
+      background-image: url("images/bg-curvy-desktop.svg");
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-position: top center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      background-color: rgb(24, 31, 54);
+    }
+
+    .top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      width: 90%;
+      padding: 30px 0;
+    }
+
+    .usti span {
+      margin-left: 30px;
+      color: grey;
+      cursor: pointer;
+      font-size: 15px;
+    }
+
+    .usti span:hover {
+      color: white;
+    }
+
+    .logo {
+      height: 30px;
+    }
+
+    .hero {
+      text-align: center;
+      margin-top: 40px;
+      max-width: 600px;
+    }
+
+    .hero img {
+      width: 100%;
+      max-width: 350px;
+    }
+
+    .hero h1 {
+      margin-top: 30px;
+      font-size: 25px;
+      line-height: 1.4;
+    }
+
+    .hero p {
+      color: rgb(185, 192, 198);
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    .btn {
+      background-color: aqua;
+      border-radius: 25px;
+      padding: 12px 35px;
+      border: none;
+      font-size: 14px;
+      color: white;
+      margin-top: 20px;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      background-color: rgba(0, 255, 255, 0.7);
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 40px;
+      width: 80%;
+      margin: 80px auto;
+      text-align: center;
+    }
+
+    .feature img {
+      height: 50px;
+    }
+
+    .feature p {
+      font-size: 12px;
+      color: rgb(185, 192, 198);
+    }
+
+    .productive {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 90%;
+      margin: 80px auto;
+    }
+
+    .productive img {
+      max-width: 400px;
+    }
+
+    .productive-text {
+      margin-left: 40px;
+    }
+
+    .productive-text h2 {
+      font-size: 22px;
+      margin-bottom: 15px;
+    }
+
+    .productive-text p {
+      font-size: 13px;
+      color: rgb(185, 192, 198);
+      line-height: 1.6;
+    }
+
+    .productive-text a {
+      display: inline-block;
+      margin-top: 10px;
+      font-size: 12px;
+      color: aquamarine;
+      text-decoration: underline;
+    }
+
+    .testimonials {
+      display: flex;
+      gap: 20px;
+      width: 90%;
+      margin: 60px auto;
+    }
+
+    .testimonial {
+      background-color: rgb(31, 41, 64);
+      padding: 20px;
+      border-radius: 5px;
+      font-size: 12px;
+      color: rgb(185, 192, 198);
+      flex: 1;
+    }
+
+    .testimonial strong {
+      display: block;
+      margin-top: 10px;
+      color: white;
+      font-size: 13px;
+      margin-left: 20px;
+    }
+
+    .cta {
+      background-color: rgb(31, 41, 64);
+      padding: 40px;
+      border-radius: 10px;
+      text-align: center;
+      width: 80%;
+      margin: 60px auto;
+    }
+
+    .cta h3 {
+      margin-bottom: 15px;
+    }
+
+    .cta p {
+      color: rgb(185, 192, 198);
+      font-size: 13px;
+      line-height: 1.6;
+    }
+
+    .cta input {
+      padding: 10px;
+      width: 60%;
+      border-radius: 20px;
+      border: none;
+      margin-right: 10px;
+    }
+
+    .cta button {
+      background-color: aqua;
+      border-radius: 20px;
+      padding: 10px 20px;
+      border: none;
+      color: white;
+      cursor: pointer;
+    }
+
+    .adam {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+    }
+
+    .icon {
+      display: flex;
+      flex-direction: row-reverse;
+      align-items: center;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <div class="top">
+      <img src="images/logo.svg" alt="logo" class="logo" />
+      <div class="usti">
+        <span>Features</span>
+        <span>Team</span>
+        <span>Sign In</span>
+      </div>
+    </div>
+    <div class="hero">
+      <img src="images/illustration-intro.png" alt="intro" />
+      <h1>
+        All your files in one secure location,<br />
+        accessible anywhere
+      </h1>
+      <p>
+        Fylo stores all your most important files in one secure location.
+        Access them wherever you need, share and collaborate with friends,
+        family, and co-workers.
+      </p>
+      <button class="btn">Get Started</button>
+    </div>
+    <div class="features">
+      <div class="feature">
+        <img src="images/icon-access-anywhere.svg" alt="" />
+        <h3>Access your files, anywhere</h3>
+        <p>
+          The ability to use a smartphone, tablet, or computer to access your
+          account means your files follow you everywhere.
+        </p>
+      </div>
+      <div class="feature">
+        <img src="images/icon-security.svg" alt="" />
+        <h3>Security you can trust</h3>
+        <p>
+          2-factor authentication and user-controlled encryption are just a
+          couple of the security features we allow to help secure your files.
+        </p>
+      </div>
+      <div class="feature">
+        <img src="images/icon-collaboration.svg" alt="" />
+        <h3>Real-time collaboration</h3>
+        <p>
+          Securely share files and folders with friends, family and colleagues
+          for live collaboration. No email attachments required.
+        </p>
+      </div>
+      <div class="feature">
+        <img src="images/icon-any-file.svg" alt="" />
+        <h3>Store any type of file</h3>
+        <p>
+          Whether you're sharing holidays photos or work documents, Fylo has
+          you covered allowing for all file types to be securely stored and
+          shared.
+        </p>
+      </div>
+    </div>
+    <div class="productive">
+      <img src="images/illustration-stay-productive.png" alt="" />
+      <div class="productive-text">
+        <h2>Stay productive, wherever you are</h2>
+        <p>
+          Never let location be an issue when accessing your files. Fylo has
+          you covered for all of your file storage needs.
+        </p>
+        <p>
+          Securely share files and folders with friends, family and colleagues
+          for live collaboration. No email attachments required.
+        </p>
+        <a href="#">See how Fylo works</a>
+      </div>
+    </div>
+    <div class="testimonials">
+      <div class="testimonial">
+        “Fylo has improved our team productivity by an order of magnitude.
+        Since making the switch our team has become a well-oiled collaboration
+        machine.”
+        <div class="icon">
+          <strong>Satish Patel, Founder & CEO, Huddle</strong>
+          <img src="images/profile-1.jpg" alt="" class="adam" />
+        </div>
+      </div>
+      <div class="testimonial">
+        “Fylo has improved our team productivity by an order of magnitude.
+        Since making the switch our team has become a well-oiled collaboration
+        machine.”
+        <div class="icon">
+          <strong>Bruce McKenzie, Founder & CEO, Huddle</strong>
+          <img src="images/profile-2.jpg" alt="" class="adam" />
+        </div>
+      </div>
+      <div class="testimonial">
+        “Fylo has improved our team productivity by an order of magnitude.
+        Since making the switch our team has become a well-oiled collaboration
+        machine.”
+        <div class="icon">
+          <strong>Iva Boyd, Founder & CEO, Huddle</strong>
+          <img src="images/profile-3.jpg" alt="" class="adam" />
+        </div>
+      </div>
+    </div>
+    <div class="cta">
+      <h3>Get early access today</h3>
+      <p>
+        It only takes a minute to sign up and our free starter tier is
+        extremely generous. If you have any questions, our support team would
+        be happy to help you.
+      </p>
+      <form>
+        <input type="email" placeholder="email@example.com" />
+        <button type="submit">Get Started For Free</button>
+      </form>
+    </div>
+  </div>
+</body>
+
+</html>
